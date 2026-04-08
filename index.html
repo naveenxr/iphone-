@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Gadgets | Phone Hunting</title>
+    <meta name="description" content="Search for top phones with Hot Gadgets. Get detailed specifications and find your perfect device.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <h1 class="logo">Hot Gadgets</h1>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>Apple Iphone 13 Pro Max</h1>
+                <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour.</p>
+                <button class="btn btn-primary" onclick="document.getElementById('search-section').scrollIntoView({behavior: 'smooth'})">Find Your Phone</button>
+            </div>
+            <div class="hero-image-container">
+                <!-- Using a placeholder or sample image for hero as per screenshot -->
+                <img src="https://fdn2.gsmarena.com/vv/bigpic/apple-iphone-13-pro-max.jpg" alt="iPhone 13 Pro Max" class="hero-image">
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section" id="search-section">
+        <div class="container search-container">
+            <h2>Search Your Phone</h2>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search by brand or name (e.g., iPhone, Samsung, Oppo)">
+                <button id="search-btn" class="btn btn-primary">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loading Spinner -->
+    <div id="loader" class="loader-container hidden">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Results Section -->
+    <section class="results-section">
+        <div class="container">
+            <div id="no-results" class="hidden">
+                <p>No phones found. Please try another search.</p>
+            </div>
+            <div id="phone-container" class="grid-container">
+                <!-- Phone cards will be injected here via JavaScript -->
+            </div>
+            <div class="show-all-container hidden" id="show-all-container">
+                <button id="btn-show-all" class="btn btn-secondary">Show All</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Phone Details -->
+    <div id="phone-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-details" class="modal-details-container">
+                <!-- Dynamic Content goes here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h3>Hot Gadgets BD</h3>
+            <p>Providing reliable tech items since 1992</p>
+            <p class="copyright">Copyright &copy; 2023 - All right reserved</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
